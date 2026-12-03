@@ -63,6 +63,7 @@ data volumes.
   * [IRONdb](https://github.com/circonus-labs/irondb-prometheus-adapter): read and write
   * [Kafka](https://github.com/Telefonica/prometheus-kafka-adapter): write
   * [Last9](https://last9.io/docs/integrations/observability/prometheus/): write
+  * [Logit.io](https://logit.io/platform/features/hosted-prometheus/): write
   * [M3DB](https://m3db.io/docs/integrations/prometheus/): read and write
   * [Mezmo](https://docs.mezmo.com/telemetry-pipelines/prometheus-remote-write-source): write
   * [New Relic](https://docs.newrelic.com/docs/set-or-remove-your-prometheus-remote-write-integration): write
